@@ -74,7 +74,11 @@ Raw GitHub URLs work independently of the custom domain. Once GitHub Pages is li
 
 ## Logos
 
-The master logo is still under development. No provisional logo is designated as official.
+The master AQUA logo is still under development. The approved PULSE team logo is available below.
+
+![PULSE — ERC AQUA Project — Earthquake Fast Response Team](logos/pulse.svg)
+
+[Download SVG](https://brand.projectaqua.eu/logos/pulse.svg) · [Logo library](logos/README.md)
 
 ## Funding and usage rights
 
