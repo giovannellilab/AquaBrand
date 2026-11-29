@@ -2,6 +2,10 @@
 
 Inspired by retro-futurist scientific travel posters, particularly NASA/JPL's Visions of the Future. Use bold simplified shapes, flat colours and restrained typography; keep technical documentation clear.
 
+## Backgrounds
+
+Use pure white (#FFFFFF) as the default background for the brand catalogue and digital documentation. Cream remains an optional artwork accent, not a default page background.
+
 ## Palette
 
 | Colour | Hex |
