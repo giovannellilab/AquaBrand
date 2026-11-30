@@ -4,7 +4,17 @@
 
 Visual identity and reusable assets for the ERC AQUA project and its software ecosystem.
 
-[Project website](https://www.projectaqua.eu/) · [Brand catalogue](https://brand.projectaqua.eu/) (once DNS and HTTPS are active) · [Visual guidelines](guidelines/visual-identity.md)
+[Project website](https://www.projectaqua.eu/) · [Brand catalogue](https://brand.projectaqua.eu/) · [Visual guidelines](guidelines/visual-identity.md)
+
+## Official AQUA logo
+
+[![AQUA — ERC Project — Hydrogen · Water · Life](logos/AQUA_logo.svg)](https://www.projectaqua.eu/)
+
+[Download SVG](https://raw.githubusercontent.com/giovannellilab/AquaBrand/main/logos/AQUA_logo.svg) · [Logo library](logos/README.md)
+
+```markdown
+[![AQUA — ERC Project](https://raw.githubusercontent.com/giovannellilab/AquaBrand/main/logos/AQUA_logo.svg)](https://www.projectaqua.eu/)
+```
 
 ## Illustrated AQUA badges
 
@@ -72,9 +82,7 @@ See [the compact badge collection](badges/compact.md) for Shields.io snippets.
 
 Raw GitHub URLs work independently of the custom domain. Once GitHub Pages is live, use `https://brand.projectaqua.eu/` followed by the same asset path. Keep published filenames stable. For immutable references, replace `main` in a raw URL with a commit SHA.
 
-## Logos
-
-The master AQUA logo is still under development. The approved PULSE team logo is available below.
+## PULSE team logo
 
 ![PULSE — ERC AQUA Project — Earthquake Fast Response Team](logos/pulse.svg)
 
